@@ -1,0 +1,5 @@
+
+cd UltrasoundProbeAPP/
+source appEnv/bin/activate
+cd src
+python3 -m app
